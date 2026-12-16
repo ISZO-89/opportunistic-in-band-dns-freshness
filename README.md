@@ -6,7 +6,14 @@
 
 This repository publishes a protocol design, a patched Chromium proof of concept, frozen experimental evidence, deterministic test vectors, and clean reconstruction helpers so that other networking engineers can reproduce the result, stress the assumptions, and try to break the design.
 
-> **Status: experimental research / PoC, v0.1.0. Not a standard and not production-ready.**
+> **Latest publication: V3 Hybrid v0.3.0 (16 December 2026). Experimental research / PoC, not a standard or production-ready.**
+>
+> - **[V3 Hybrid technical architecture](V3_HYBRID/README.md)** — demand-coupled DNSSEC-rooted in-band freshness, browser-owned Shared Broker, Primary/Standby, mandatory Origin revalidation, Grace and RETAINED fallback.
+> - **[Full V3 source/evidence archive (GitHub Release)](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.3.0)**
+> - **[V3 Zenodo DOI: 10.5281/zenodo.25295567](https://doi.org/10.5281/zenodo.25295567)**
+> - **[V3 rights and attribution](V3_HYBRID/RIGHTS-AND-LICENSE.md)** — original V3 material has different rights from the previously published V1 and Chromium upstream sources.
+>
+The sections below document the historical **V1 v0.1.0** research release. For the newer V3 Hybrid architecture and measurements, follow the links above.
 
 ## Scope first: what v0.1 actually tests
 
