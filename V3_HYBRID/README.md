@@ -58,7 +58,7 @@ The frozen experimental build used patched Chromium 151 with HTTP/3, real DNSSEC
 - Freeze date: `2026-10-31`.
 - Canonical runs: `20260920T072132Z`, `20260920T081625Z`, `20260920T082936Z`, `20261031T085739Z`.
 
-**Publication state:** This directory publishes the V3 technical description and provenance. The binary source/evidence archive must be attached separately before the *complete implementation-and-evidence release* can be described as available on GitHub. No V3-specific Zenodo DOI has been minted yet.
+**Publication state:** V3 Hybrid v0.3.0 was published on 16 December 2026. The complete V3 implementation-and-evidence ZIP is attached to the [GitHub v0.3.0 release](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.3.0). Its Zenodo version DOI is [10.5281/zenodo.25295567](https://doi.org/10.5281/zenodo.25295567). The automatically generated Zenodo source snapshot is separate from the complete V3 release asset; consult the GitHub release for the complete implementation archive.
 
 ## Limits
 
