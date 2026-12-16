@@ -13,6 +13,6 @@ The **core novelty hypothesis** concerns how already-authenticated application t
 
 **Freeze provenance:** Chromium base `782af9cb30a53f54487e5d2e44738645a8ec457c`, V3 patch SHA-256 `417606d09b8555a57152e8cc5a94f68d2e738f25448947577e173b46a4b44c4c`.
 
-**Current GitHub status:** Technical description is published in this directory. The complete 166-file V3 implementation/evidence archive **is not yet included in the repository or a formal GitHub Release**. It must not be presented as uploaded until its contents are available. No V3 DOI has yet been issued.
+**Published release:** The complete 166-file V3 implementation/evidence archive is available as an asset of the [GitHub v0.3.0 release](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.3.0) (published 16 December 2026). The V3 Zenodo version DOI is [10.5281/zenodo.25295567](https://doi.org/10.5281/zenodo.25295567). The automatically generated GitHub source snapshot and the separately attached complete V3 release archive are distinct files.
 
 Full rights statement: [RIGHTS-AND-LICENSE.md](RIGHTS-AND-LICENSE.md); earlier public V1 research remains available at [v0.1.0](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.1.0).
