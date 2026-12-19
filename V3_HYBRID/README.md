@@ -6,6 +6,9 @@
 **Publication documentation:** 16 December 2026  
 **Predecessor:** [V1 v0.1.0](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.1.0), [DOI 10.5281/zenodo.22120931](https://doi.org/10.5281/zenodo.22120931).
 
+> **For technical reviewers:** [Start here: V3 review guide](REVIEW_GUIDE.md). Read the [15 security invariants](docs/V3_SECURITY_INVARIANTS.md) and [Native-Mojo benchmark audit](docs/V3_NATIVE_MOJO_WARM_BENCHMARK_AUDIT.md) directly on GitHub. The **full technical report** (`docs/V3_TECHNICAL_REPORT.md`), **complete Chromium patch** and **raw evidence** are inside the [v0.3.0 release archive](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.3.0), not in this GitHub directory. Within the archive, the top-level `README.md` is the rights map; start with the technical report for an implementation review.
+
+
 ## Core idea
 
 Classic DNS/DNSSEC is retained as **bootstrap, recovery and root of trust**. During genuine authenticated application traffic, the Origin can carry a signed, versioned service-state update. An authorized client verifies and commits the update; a browser-owned Shared Broker makes the current state available across NetworkContexts without becoming an independent source of authority.
