@@ -9,6 +9,9 @@ This repository publishes a protocol design, a patched Chromium proof of concept
 > **Latest publication: V3 Hybrid v0.3.0 (16 December 2026). Experimental research / PoC, not a standard or production-ready.**
 >
 > - **[V3 Hybrid technical architecture](V3_HYBRID/README.md)** — demand-coupled DNSSEC-rooted in-band freshness, browser-owned Shared Broker, Primary/Standby, mandatory Origin revalidation, Grace and RETAINED fallback.
+> - **[V3 reviewer entry point: problem, mechanism, evidence and file paths](V3_HYBRID/REVIEW_GUIDE.md)** — start here if you want to understand or audit V3 rather than V1.
+> - **[V3 security invariants I1–I15](V3_HYBRID/docs/V3_SECURITY_INVARIANTS.md)** and **[warm-Joiner benchmark audit](V3_HYBRID/docs/V3_NATIVE_MOJO_WARM_BENCHMARK_AUDIT.md)** — readable without downloading the archive.
+> - **[V3 Hybrid technical architecture](V3_HYBRID/README.md)** — demand-coupled DNSSEC-rooted in-band freshness, browser-owned Shared Broker, Primary/Standby, mandatory Origin revalidation, Grace and RETAINED fallback.
 > - **[Full V3 source/evidence archive (GitHub Release)](https://github.com/ISZO-89/opportunistic-in-band-dns-freshness/releases/tag/v0.3.0)**
 > - **[V3 Zenodo DOI: 10.5281/zenodo.25295567](https://doi.org/10.5281/zenodo.25295567)**
 > - **[V3 rights and attribution](V3_HYBRID/RIGHTS-AND-LICENSE.md)** — original V3 material has different rights from the previously published V1 and Chromium upstream sources.
